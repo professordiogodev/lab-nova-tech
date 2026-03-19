@@ -1,0 +1,17 @@
+sku	produto	desconto_percentagem	data_inicio	data_fim	tipo_promocao	observacoes
+NT-SM001	iPhone 15	10	01/01/2025	31/01/2025	Saldos de Inverno	"Aplicável em todas as lojas, stock limitado"
+NT-SM002	Samsung Galaxy S24	15	01/01/2025	31/01/2025	Saldos de Inverno	"Inclui oferta de capa protetora, enquanto durar stock"
+NT-SM004	Xiaomi 14	20	15/01/2025	28/02/2025	Promoção Especial	Apenas nas lojas do Norte
+NT-LP001	MacBook Air M3	5	01/02/2025	14/02/2025	Dia dos Namorados	"Oferta de gravação personalizada, mediante pedido"
+NT-LP002	Dell XPS 15	12	01/02/2025	28/02/2025	Promoção Mensal	Válido com cartão NovaTech
+NT-AC001	AirPods Pro 2	25	15/02/2025	15/03/2025	Promoção de Primavera	"Desconto aplicado no checkout, não acumulável"
+NT-AC002	Logitech MX Master 3S	30	01/03/2025	31/03/2025	Promoção de Primavera	Todas as lojas
+NT-AC004	Anker PowerBank 20000mAh	15	01/01/2025	31/03/2025	Trimestral	"Pack com cabo USB-C incluído, oferta limitada"
+NT-TB001	iPad Air M2	8	14/02/2025	14/02/2025	Dia dos Namorados	Apenas online (recolha em loja)
+NT-TB003	Lenovo Tab P12 Pro	18	01/03/2025	15/03/2025	Promoção de Primavera	"Inclui capa teclado, stock limitado a 50 unidades"
+NT-GM002	Nintendo Switch OLED	10	01/02/2025	28/02/2025	Carnaval Gaming	Oferta de jogo à escolha
+NT-GM003	Xbox Series X	5	01/03/2025	31/03/2025	Promoção de Primavera	"3 meses de Game Pass incluídos, ativação na loja"
+NT-GM004	SteelSeries Arctis Nova 7	20	15/01/2025	15/02/2025	Gaming Week	Apenas para membros NovaTech+
+NT-SM003	Google Pixel 8	12	01/03/2025	31/03/2025	Promoção de Primavera	Todas as lojas
+NT-SM005	OnePlus 12	10	15/02/2025	15/03/2025	Flash Sale	"Limitado a 100 unidades, uma por cliente"
+NT-LP005	ASUS ZenBook 14	15	01/03/2025	31/03/2025	Back to School	Mediante apresentação de cartão de estudante

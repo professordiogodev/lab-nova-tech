@@ -1,0 +1,27 @@
+sku;produto;loja;stock;stock_minimo;ultima_reposicao
+NT-SM001;iPhone 15;NovaTech Lisboa Centro;25;10;2025-02-01
+NT-SM001;iPhone 15;NovaTech Porto Boavista;18;10;2025-01-28
+NT-SM001;iPhone 15;NovaTech Braga Parque;8;5;2025-01-25
+NT-SM002;Samsung Galaxy S24;NovaTech Lisboa Centro;30;10;2025-02-03
+NT-SM002;Samsung Galaxy S24;NovaTech Coimbra Shopping;12;5;2025-01-30
+NT-SM003;Google Pixel 8;NovaTech Porto Boavista;15;5;2025-02-02
+NT-SM004;Xiaomi 14;NovaTech Aveiro Forum;20;8;2025-01-27
+NT-SM005;OnePlus 12;NovaTech Porto Boavista;14;5;2025-02-05
+NT-LP001;MacBook Air M3;NovaTech Lisboa Centro;10;3;2025-02-04
+NT-LP001;MacBook Air M3;NovaTech Setúbal Centro;5;2;2025-01-20
+NT-LP002;Dell XPS 15;NovaTech Coimbra Shopping;7;3;2025-01-22
+NT-LP003;Lenovo ThinkPad X1 Carbon;NovaTech Aveiro Forum;6;2;2025-02-01
+NT-LP004;HP Spectre x360;NovaTech Lisboa Centro;8;3;2025-01-29
+NT-LP005;ASUS ZenBook 14;NovaTech Faro Marina;4;2;2025-02-06
+NT-AC001;AirPods Pro 2;NovaTech Porto Boavista;40;15;2025-02-05
+NT-AC002;Logitech MX Master 3S;NovaTech Faro Marina;22;8;2025-01-31
+NT-AC003;Samsung T7 SSD 1TB;NovaTech Setúbal Centro;18;5;2025-02-02
+NT-AC004;Anker PowerBank 20000mAh;NovaTech Porto Boavista;35;10;2025-01-26
+NT-AC005;Keychron K2 Mechanical Keyboard;NovaTech Lisboa Centro;12;4;2025-02-03
+NT-TB001;iPad Air M2;NovaTech Braga Parque;9;3;2025-01-28
+NT-TB002;Samsung Galaxy Tab S9;NovaTech Setúbal Centro;11;4;2025-02-01
+NT-TB003;Lenovo Tab P12 Pro;NovaTech Coimbra Shopping;14;5;2025-01-30
+NT-GM001;PS5 DualSense Controller;NovaTech Faro Marina;28;10;2025-02-04
+NT-GM002;Nintendo Switch OLED;NovaTech Braga Parque;6;3;2025-01-25
+NT-GM003;Xbox Series X;NovaTech Funchal;3;2;2025-02-05
+NT-GM004;SteelSeries Arctis Nova 7;NovaTech Braga Parque;10;4;2025-01-29

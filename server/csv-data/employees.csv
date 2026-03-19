@@ -1,0 +1,22 @@
+﻿# Relatório de funcionários NovaTech - Gerado em 2025-02-15 - Confidencial
+id,nome,loja,cargo,data_admissao,salario_bruto,departamento
+1,Ana Rodrigues,NovaTech Lisboa Centro,Gerente de Loja,2018-03-15,2800.00,Gestão
+2,Bruno Costa,NovaTech Lisboa Centro,Técnico de Vendas,2019-05-20,1400.00,Vendas
+3,Carla Mendes,NovaTech Lisboa Centro,Técnico de Vendas,2020-01-10,1350.00,Vendas
+4,Daniel Ferreira,NovaTech Porto Boavista,Gerente de Loja,2018-07-22,2700.00,Gestão
+5,Eva Santos,NovaTech Porto Boavista,Técnico de Suporte,2019-09-01,1500.00,Suporte
+6,Fábio Oliveira,NovaTech Porto Boavista,Técnico de Vendas,2020-03-15,1350.00,Vendas
+7,Gabriela Lima,NovaTech Braga Parque,Gerente de Loja,2019-01-10,2500.00,Gestão
+8,Hugo Pereira,NovaTech Braga Parque,Técnico de Vendas,2019-06-01,1300.00,Vendas
+9,Iris Martins,NovaTech Coimbra Shopping,Gerente de Loja,2019-06-05,2500.00,Gestão
+10,Jorge Almeida,NovaTech Coimbra Shopping,Técnico de Vendas,2020-02-01,1300.00,Vendas
+11,Karen Sousa,NovaTech Faro Marina,Gerente de Loja,2020-02-20,2400.00,Gestão
+12,Luís Ribeiro,NovaTech Faro Marina,Técnico de Vendas,2020-08-10,1250.00,Vendas
+13,Marta Gomes,NovaTech Aveiro Forum,Gerente de Loja,2020-09-01,2400.00,Gestão
+14,Nuno Carvalho,NovaTech Aveiro Forum,Técnico de Suporte,2021-01-15,1450.00,Suporte
+15,Olga Teixeira,NovaTech Setúbal Centro,Gerente de Loja,2021-04-18,2350.00,Gestão
+16,Paulo Neves,NovaTech Setúbal Centro,Técnico de Vendas,2021-09-01,1250.00,Vendas
+17,Quévin Dias,NovaTech Funchal,Gerente de Loja,2022-01-12,2300.00,Gestão
+18,Rosa Fernandes,NovaTech Funchal,Técnico de Vendas,2022-06-01,1200.00,Vendas
+19,Sérgio Lopes,NovaTech Lisboa Centro,Técnico de Suporte,2021-03-01,1500.00,Suporte
+20,Tânia Pinto,NovaTech Porto Boavista,Técnico de Vendas,2021-11-15,1300.00,Vendas
